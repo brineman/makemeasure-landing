@@ -11,7 +11,6 @@ const navLinks = [
   { name: "The Loop", href: "#the-loop" },
   { name: "Curator", href: "#curator" },
   { name: "Features", href: "#features" },
-  { name: "Pricing", href: "#pricing" },
   { name: "About", href: "#about" },
 ];
 
@@ -587,28 +586,17 @@ export default function Landing() {
                 ))}
               </div>
 
-              <!--
               {/* Desktop CTA */}
               <div
                 style={{ display: "flex", alignItems: "center", gap: "16px" }}
                 className="desktop-cta"
               >
                 <a
-                  href="https://app.makemeasure.com/auth"
-                  style={{
-                    color: `${colors.foreground}B3`,
-                    textDecoration: "none",
-                    fontFamily: fonts.body,
-                    transition: "all 0.5s ease",
-                    fontSize: isScrolled ? "12px" : "14px",
+                  href="#about"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    scrollTo("about");
                   }}
-                  onMouseEnter={(e) => (e.currentTarget.style.color = colors.foreground)}
-                  onMouseLeave={(e) => (e.currentTarget.style.color = `${colors.foreground}B3`)}
-                >
-                  Sign in
-                </a>
-                <a
-                  href="https://app.makemeasure.com/auth"
                   style={{
                     backgroundColor: colors.foreground,
                     color: colors.background,
@@ -626,10 +614,9 @@ export default function Landing() {
                   onMouseEnter={(e) => (e.currentTarget.style.opacity = "0.9")}
                   onMouseLeave={(e) => (e.currentTarget.style.opacity = "1")}
                 >
-                  Get Started
+                  Early access
                 </a>
               </div>
-         -->     
 
               {/* Mobile Menu Button */}
               <button
@@ -726,9 +713,8 @@ export default function Landing() {
                   </a>
                 ))}
               </div>
-              <!--
-              
-                <div
+
+              <div
                 style={{
                   display: "flex",
                   gap: "16px",
@@ -741,27 +727,11 @@ export default function Landing() {
                 }}
               >
                 <a
-                  href="https://app.makemeasure.com/auth"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  style={{
-                    flex: 1,
-                    padding: "16px",
-                    fontSize: "16px",
-                    borderRadius: "9999px",
-                    border: `1px solid ${colors.border}`,
-                    backgroundColor: "transparent",
-                    color: colors.foreground,
-                    fontFamily: fonts.body,
-                    textDecoration: "none",
-                    textAlign: "center",
-                    display: "block",
+                  href="#about"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    scrollTo("about");
                   }}
-                >
-                  Sign in
-                </a>
-                <a
-                  href="https://app.makemeasure.com/auth"
-                  onClick={() => setIsMobileMenuOpen(false)}
                   style={{
                     flex: 1,
                     padding: "16px",
@@ -776,13 +746,13 @@ export default function Landing() {
                     display: "block",
                   }}
                 >
-                  Get Started
+                  Reach out for early access
                 </a>
               </div>
             </div>
           </div>
         </header>
--->
+
         {/* ═══════════════════════ SECTION 1: HERO ═══════════════════════ */}
         <section
           ref={heroRef}
@@ -906,7 +876,11 @@ export default function Landing() {
               className="hero-ctas"
             >
               <a
-                href="https://app.makemeasure.com/auth"
+                href="#about"
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollTo("about");
+                }}
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
@@ -923,13 +897,13 @@ export default function Landing() {
                   cursor: "pointer",
                   transition: "all 0.3s ease",
                   textDecoration: "none",
-                  width: 200,
+                  width: 260,
                   textAlign: "center",
                 }}
                 onMouseEnter={(e) => { e.currentTarget.style.opacity = "0.9"; }}
                 onMouseLeave={(e) => { e.currentTarget.style.opacity = "1"; }}
               >
-                Try Make Measure →
+                Reach out for early access →
               </a>
               <button
                 style={{
@@ -946,7 +920,7 @@ export default function Landing() {
                   fontWeight: 300,
                   cursor: "pointer",
                   transition: "all 0.3s ease",
-                  width: 200,
+                  width: 260,
                   textAlign: "center",
                 }}
                 onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = `${colors.foreground}0D`; }}
@@ -993,7 +967,7 @@ export default function Landing() {
                   playsInline
                   style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                 >
-                  <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MakeMeasureDemoFull.mp4" type="video/mp4" type="video/mp4" />
+                  <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MakeMeasureDemoFull.mp4" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -1722,7 +1696,7 @@ export default function Landing() {
         {/* ═══════════════════════ SECTION 7: THE PROOF + CTA ═══════════════════════ */}
         <section
           ref={section8Ref}
-          id="pricing"
+          id="early-access"
           style={{
             position: "relative",
             backgroundColor: "transparent",
@@ -1799,32 +1773,11 @@ export default function Landing() {
               </div>
             </FadeIn>*/}
 
-            {/* ═══════════════════════ Pricing ═══════════════════════ */}
+            {/* ═══════════════════════ What's inside ═══════════════════════ */}
             <FadeIn delay={300}>
-              <div className="pricing-columns" style={{ display: "flex", justifyContent: "center", gap: 80, marginTop: 50, maxWidth: 1100, width: "100%", alignItems: "flex-start" }}>
-                {/* ═══════════════════════ Left: Price ═══════════════════════ */}
-                
-               
-
-                <div style={{ textAlign: "left", flex: "0 0 auto" }}>
-
-                <div style={{ fontFamily: FONT_BODY, fontSize: 12, color: "rgba(255,255,255,0.8)", marginTop: 12 }}>
-                   FOUNDER SERIES PRICING
-                  </div> 
-                  <div style={{ fontFamily: FONT_DISPLAY, fontSize: 32, color: "#FFFEFB", lineHeight: 1.0, marginTop: 12 }}>
-                    $29/seat/month
-                  </div>
-                  <div style={{ fontFamily: FONT_BODY, fontSize: 14, color: "rgba(255,255,255,0.4)", marginTop: 12 }}>
-                  $49/month after year one
-                  </div>
-                 
-                  <div style={{ fontFamily: FONT_BODY, fontSize: 14, color: "rgba(255,255,255,0.8)", marginTop: 12 }}>
-                    7-day free trial, with all features. <br/> Cancel anytime.
-                  </div>
-                </div>
-
-                {/* Right: Feature highlights */}
-                <div className="pricing-features" style={{ textAlign: "left" }}>
+              <div className="proof-columns" style={{ display: "flex", justifyContent: "center", gap: 80, marginTop: 50, maxWidth: 1100, width: "100%", alignItems: "flex-start" }}>
+                {/* Feature highlights */}
+                <div className="proof-features" style={{ textAlign: "left" }}>
                   {[
                     "One creative workspace for the whole campaign.",
                     "Strategic AI partner across every mode.",
@@ -1865,12 +1818,15 @@ export default function Landing() {
               </div>
             </FadeIn>
 
-            <!--
             {/* ═══════════════════════ CTA ═══════════════════════ */}
             <FadeIn delay={450}>
               <a
                 className="cta-big"
-                href="https://app.makemeasure.com/auth"
+                href="#about"
+                onClick={(e) => {
+                  e.preventDefault();
+                  scrollTo("about");
+                }}
                 style={{
                   background: "#F7FF9E",
                   color: "#1C1A1F",
@@ -1895,13 +1851,12 @@ export default function Landing() {
                   e.currentTarget.style.boxShadow = "none";
                 }}
               >
-                Start your free trial →
+                Reach out for early access →
               </a>
             </FadeIn>
           </div>
         </section>
-          -->
-          
+
         {/* ═══════════════════════ SECTION 8: ABOUT ═══════════════════════ */}
         <section
           ref={section9Ref}
@@ -2169,7 +2124,7 @@ export default function Landing() {
                   borderRadius: 16,
                 }}
               >
-                <source src="https://dozvuosviqxeutfastqn.supabase.co/storage/v1/object/public/marketing/MakeMeasureDemo2.mp4" />
+                <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MakeMeasureDemoFull.mp4" type="video/mp4" />
               </video>
             </div>
           </div>
@@ -2403,11 +2358,15 @@ export default function Landing() {
               </div>
             </div>
 
-              <!--
             {/* Bottom CTA */}
             <div style={{ textAlign: "center", padding: "0 24px 80px" }}>
               <a
-                href="https://app.makemeasure.com/auth"
+                href="#about"
+                onClick={(e) => {
+                  e.preventDefault();
+                  setShowFeaturesModal(false);
+                  scrollTo("about");
+                }}
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
@@ -2423,14 +2382,13 @@ export default function Landing() {
                   cursor: "pointer",
                 }}
               >
-                Start your free trial →
+                Reach out for early access →
               </a>
             </div>
             </div>
           </div>
         )}
       </div>
-          -->
 
       {/* Responsive Styles */}
       <style>
@@ -2492,8 +2450,8 @@ export default function Landing() {
             .about-columns p {
               text-align: left !important;
             }
-            .pricing-features,
-            .pricing-features > div {
+            .proof-features,
+            .proof-features > div {
               text-align: left !important;
             }
             .footer-row {
@@ -2543,13 +2501,13 @@ export default function Landing() {
               margin: 0 auto 28px !important;
               display: block !important;
             }
-            .pricing-columns {
+            .proof-columns {
               flex-direction: column !important;
               gap: 30px !important;
               align-items: center !important;
               text-align: center !important;
             }
-            .pricing-columns > div {
+            .proof-columns > div {
               text-align: center !important;
             }
             .platform-logos {
@@ -2558,7 +2516,7 @@ export default function Landing() {
               justify-content: center !important;
               margin-bottom: 0px !important;
             }
-            #pricing {
+            #early-access {
               padding: 120px 0px !important;
             }
             .cta-big {
