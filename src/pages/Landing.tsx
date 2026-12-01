@@ -965,9 +965,10 @@ export default function Landing() {
                   loop
                   muted
                   playsInline
+                  poster="/videos/hero-poster.jpg"
                   style={{ position: "absolute", top: 0, left: 0, width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                 >
-                  <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MakeMeasureDemoFull.mp4" type="video/mp4" />
+                  <source src="/videos/hero-loop.mp4" type="video/mp4" />
                 </video>
               </div>
             </div>
@@ -1359,9 +1360,10 @@ export default function Landing() {
                   loop
                   muted
                   playsInline
+                  poster="/videos/curator-poster.jpg"
                   style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                 >
-                  <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MMCurator.mp4" type="video/mp4" />
+                  <source src="/videos/curator.mp4" type="video/mp4" />
                 </video>
               </div>
             </FadeIn>
@@ -1479,9 +1481,10 @@ export default function Landing() {
                     loop
                     muted
                     playsInline
+                    poster="/videos/make-mode-poster.jpg"
                     style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                   >
-                    <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MakeMode.mp4" type="video/mp4" />
+                    <source src="/videos/make-mode.mp4" type="video/mp4" />
                   </video>
                 </div>
               </div>
@@ -1581,9 +1584,10 @@ export default function Landing() {
                     loop
                     muted
                     playsInline
+                    poster="/videos/ship-mode-poster.jpg"
                     style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                   >
-                    <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/ShipMode.mp4" type="video/mp4" />
+                    <source src="/videos/ship-mode.mp4" type="video/mp4" />
                   </video>
                 </div>
               </div>
@@ -1683,9 +1687,10 @@ export default function Landing() {
                     loop
                     muted
                     playsInline
+                    poster="/videos/measure-mode-poster.jpg"
                     style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
                   >
-                    <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MeasureMode.mp4" type="video/mp4" />
+                    <source src="/videos/measure-mode.mp4" type="video/mp4" />
                   </video>
                 </div>
               </div>

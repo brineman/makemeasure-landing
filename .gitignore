@@ -4,3 +4,4 @@ dist
 .env
 .env.*
 *.mp4
+!public/videos/*.mp4
