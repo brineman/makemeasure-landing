@@ -2108,24 +2108,20 @@ export default function Landing() {
               >
                 ×
               </button>
-              <video
-                autoPlay
-                loop
-                controls
-                controlsList="nodownload noplaybackrate"
-                disablePictureInPicture
-                playsInline
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/HnnhNwL5cbc?rel=0&playsinline=1"
+                title="Make Measure product demo video"
+                allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                allowFullScreen
                 style={{
                   width: "100%",
                   height: "100%",
-                  objectFit: "cover",
                   display: "block",
+                  border: "none",
                   backgroundColor: "#1C1A1F",
                   borderRadius: 16,
                 }}
-              >
-                <source src="https://pub-1d97ce4db98043e5b06cf49e1b894e50.r2.dev/MakeMeasureDemoFull.mp4" type="video/mp4" />
-              </video>
+              />
             </div>
           </div>
         )}
