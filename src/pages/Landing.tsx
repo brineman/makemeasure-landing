@@ -875,6 +875,32 @@ export default function Landing() {
               }}
               className="hero-ctas"
             >
+              <button
+                onClick={() => setShowDemoModal(true)}
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: "8px",
+                  backgroundColor: colors.foreground,
+                  color: colors.background,
+                  border: "1px solid transparent",
+                  borderRadius: "9999px",
+                  padding: "14px 26px",
+                  whiteSpace: "nowrap",
+                  fontSize: "14px",
+                  fontFamily: fonts.display,
+                  fontWeight: 300,
+                  cursor: "pointer",
+                  transition: "all 0.3s ease",
+                  width: 260,
+                  textAlign: "center",
+                }}
+                onMouseEnter={(e) => { e.currentTarget.style.opacity = "0.9"; }}
+                onMouseLeave={(e) => { e.currentTarget.style.opacity = "1"; }}
+              >
+                Watch the demo
+              </button>
               <a
                 href="#about"
                 onClick={(e) => {
@@ -885,12 +911,12 @@ export default function Landing() {
                   display: "inline-flex",
                   alignItems: "center",
                   justifyContent: "center",
-                  gap: "8px",
-                  backgroundColor: colors.foreground,
-                  color: colors.background,
-                  border: "none",
+                  backgroundColor: "transparent",
+                  color: colors.foreground,
+                  border: `1px solid ${colors.border}`,
                   borderRadius: "9999px",
-                  padding: "14px 28px",
+                  padding: "14px 26px",
+                  whiteSpace: "nowrap",
                   fontSize: "14px",
                   fontFamily: fonts.display,
                   fontWeight: 300,
@@ -900,35 +926,11 @@ export default function Landing() {
                   width: 260,
                   textAlign: "center",
                 }}
-                onMouseEnter={(e) => { e.currentTarget.style.opacity = "0.9"; }}
-                onMouseLeave={(e) => { e.currentTarget.style.opacity = "1"; }}
+                onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = `${colors.foreground}0D`; }}
+                onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = "transparent"; }}
               >
                 Reach out for early access →
               </a>
-              <button
-                style={{
-                  display: "inline-flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  backgroundColor: "transparent",
-                  color: colors.foreground,
-                  border: `1px solid ${colors.border}`,
-                  borderRadius: "9999px",
-                  padding: "14px 28px",
-                  fontSize: "14px",
-                  fontFamily: fonts.display,
-                  fontWeight: 300,
-                  cursor: "pointer",
-                  transition: "all 0.3s ease",
-                  width: 260,
-                  textAlign: "center",
-                }}
-                onMouseEnter={(e) => { e.currentTarget.style.backgroundColor = `${colors.foreground}0D`; }}
-                onMouseLeave={(e) => { e.currentTarget.style.backgroundColor = "transparent"; }}
-                onClick={() => setShowDemoModal(true)}
-              >
-                Watch the demo
-              </button>
             </div>
           </div>
 
